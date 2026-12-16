@@ -8,14 +8,19 @@ After hours I work on AI agents that write code. My Claude Code plugin [trust-th
 
 Find me on [LinkedIn](https://www.linkedin.com/in/longdo2302).
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![BigQuery](https://img.shields.io/badge/BigQuery-1A73E8?style=flat-square&logo=googlebigquery&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-C7422B?style=flat-square)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
+#### BI & analytics
 ![Looker](https://img.shields.io/badge/Looker-1967D2?style=flat-square&logo=looker&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square)
 ![Qlik Sense](https://img.shields.io/badge/Qlik_Sense-007A3D?style=flat-square&logo=qlik&logoColor=white)
 ![Dataiku](https://img.shields.io/badge/Dataiku-00807A?style=flat-square&logo=dataiku&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0969DA?style=flat-square&logo=githubactions&logoColor=white)
+
+#### Data engineering
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-1A73E8?style=flat-square&logo=googlebigquery&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-C7422B?style=flat-square)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
+
+#### AI & dev tooling
 ![Claude Code](https://img.shields.io/badge/Claude_Code-B5583A?style=flat-square&logo=claude&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0969DA?style=flat-square&logo=githubactions&logoColor=white)
